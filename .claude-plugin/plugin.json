@@ -1,6 +1,6 @@
 {
   "name": "churchtools-extension-builder",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Eigene ChurchTools-Erweiterungen (Custom Modules unter /ccm/...) für jede ChurchTools-Instanz bauen, packen und installieren.",
   "author": {
     "name": "Otto Schmidt"
