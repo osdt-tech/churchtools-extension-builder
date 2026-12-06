@@ -1,4 +1,4 @@
-# ChurchTools Extension Builder by OSDT
+# ChurchTools Extension Builder by osdt.dev
 
 Lässt Claude eigene Erweiterungen (Custom Modules) für **jede ChurchTools-Instanz** bauen – vom Vite-Projekt über die fertige ZIP bis zur Installation.
 
